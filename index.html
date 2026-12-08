@@ -1,285 +1,58 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mokshith Mannuru's personal homepage.">
 <title>Mokshith Mannuru</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+<style>
+:root { color-scheme: light; background: #faf9f6; color: #262522; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 18px; line-height: 1.65; }
+main { max-width: 720px; margin: 70px auto; padding: 0 26px 45px; }
+h1 { font-size: 2.15rem; line-height: 1.2; font-weight: normal; margin: 0 0 12px; }
+nav { font-size: 16px; margin-bottom: 34px; }
+a { color: #31577c; text-underline-offset: 3px; }
+a:hover { color: #172e45; }
+a:focus-visible { outline: 2px solid #31577c; outline-offset: 3px; }
+h2 { font-size: 1.35rem; font-weight: normal; margin: 34px 0 12px; }
+p { margin: 0 0 18px; }
+ul { padding-left: 23px; margin: 0; }
+li { margin-bottom: 12px; padding-left: 3px; }
+@media (max-width: 600px) { main { margin: 38px auto; padding: 0 22px 30px; } body { font-size: 17px; } h1 { font-size: 1.9rem; } }
+</style>
 </head>
-
 <body>
-
-<div class="container">
-
-  <h1>Mokshith Mannuru</h1>
-
-  <p class="subtitle">
-    BS/MS Computer Science @ Georgia Tech
-  </p>
-
-  <nav>
-    <a href="https://linkedin.com/in/mokshithmannuru"><i class="fab fa-linkedin"></i></a>
-    <a href="https://github.com/mmannuru"><i class="fab fa-github"></i></a>
-    <a href="https://leetcode.com/mmannuru"><i class="fas fa-code"></i></a>
-    <a href="mailto:mmannuru3@gatech.edu"><i class="fas fa-envelope"></i></a>
-  </nav>
-
-  <img src="images/profile.jpg" class="profile">
-
-
-  <!-- ABOUT -->
-  <h2 class="classic">About</h2>
-
-  <p>
-    I'm a BS/MS CS student at Georgia Tech motivated by a desire to solve challenging problems.
-  </p>
-
-  <p>
-    I’m fascinated by one of software’s core paradoxes: computers are fundamentally dumb. 
-    At the lowest level, they simply flip billions of transistors on and off. Yet somehow, we've 
-    learned how to turn that into systems that recognize images, understand language, 
-    and learn incredibly complex patterns.
-  </p>
-
-  <p>
-    This has shaped how I think about software at every level. Through internships and research, 
-    I've worked across applied AI, machine learning, and backend systems. But more than any specific 
-    domain, I just want to understand things deeply – and build stuff that solves interesting problems.
-  </p>
-
-
-  <!-- EXPERIENCE -->
-  <h2 class="classic">Experience</h2>
-
-  <div class="experience">
-
-    <div class="job">
-      <img src="images/google.png" class="logo">
-      <div>
-        <div class="job-company">Google</div>
-        <div class="job-title">Software Engineer Intern (Applied AI)</div>
-        <ul class="job-bullets">
-          <li>Incoming intern working on systems for evaluation and optimization of conversational AI agents</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="job">
-      <img src="images/circle.png" class="logo">
-      <div>
-        <div class="job-company">Circle</div>
-        <div class="job-title">Software Engineer Intern (AI Platform)</div>
-        <ul class="job-bullets">
-          <li>Built LLM-powered text-to-SQL platform and backend systems</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="job">
-      <img src="images/dell.png" class="logo">
-      <div>
-        <div class="job-company">Dell Technologies</div>
-        <div class="job-title">Graduate Machine Learning Intern</div>
-        <ul class="job-bullets">
-          <li>Built agentic RAG pipelines and hybrid classification systems</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="job">
-      <img src="images/gatech.png" class="logo">
-      <div>
-        <div class="job-company">Georgia Tech Research Institute</div>
-        <div class="job-title">Research Assistant</div>
-        <ul class="job-bullets">
-          <li>LLM-guided neural architecture search + evolutionary algorithms</li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
-
-
-  <!-- PROJECTS -->
-  <h2 class="classic">Projects</h2>
-
-  <div class="project">
-    <div class="project-title">GPU Inference Scheduling</div>
-    <p class="project-desc">
-      Learning cost models to optimize GPU request placement across clusters
-    </p>
-  </div>
-
-  <div class="project">
-    <div class="project-title">Melody Metrics</div>
-    <p class="project-desc">
-      Spotify analytics platform using Django and the Spotify API
-    </p>
-  </div>
-
-  <div class="project">
-    <div class="project-title">GameLogs</div>
-    <p class="project-desc">
-      Gaming review platform built with Node.js, PostgreSQL and IGDB
-    </p>
-  </div>
-
-
-  <!-- CURRENTLY THINKING ABOUT -->
-  <div class="section-title">Currently Thinking About</div>
-
-  <div class="think-grid">
-    <div class="think-card">
-      <div class="think-dot"></div>
-      <div class="think-text">How to balance deeply learning in a world that's moving 10x faster because of AI</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot"></div>
-      <div class="think-text">How to use my skills to build things that actually make the world a little better</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot"></div>
-      <div class="think-text">Whether speed - shipping fast, learning fast - comes at the cost of depth</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot"></div>
-      <div class="think-text">What actually matters to me as an engineer</div>
-    </div>
-    <div class="think-card wide">
-      <div class="think-dot"></div>
-      <div class="think-text">Why some ideas feel obvious in hindsight but take forever to truly understand</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot sport"></div>
-      <div class="think-text">Can the Delhi Capitals please win the IPL this year</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot sport"></div>
-      <div class="think-text">Who’s going to stop the OKC Thunder — at this point, hopefully literally anyone</div>
-    </div>
-  </div>
-
-
-  <!-- THINGS I BELIEVE -->
-  <div class="section-title">Things I Believe</div>
-
-  <div class="beliefs-list">
-    <div class="belief-item"><span class="belief-num">01</span><span class="belief-text">Luck and randomness play a bigger role in outcomes than most people admit.</span></div>
-    <div class="belief-item"><span class="belief-num">02</span><span class="belief-text">Clean, simple solutions are almost always better than overengineered ones.</span></div>
-    <div class="belief-item"><span class="belief-num">03</span><span class="belief-text">You don't really understand something until you try to build it.</span></div>
-    <div class="belief-item"><span class="belief-num">04</span><span class="belief-text">The world rewards speed, but real understanding takes time.</span></div>
-    <div class="belief-item"><span class="belief-num">05</span><span class="belief-text">Hard work doesn't always pay off, but not working hard almost guarantees it won't.</span></div>
-    <div class="belief-item"><span class="belief-num">06</span><span class="belief-text">Engineers should consciously choose to build things that make the world better.</span></div>
-    <div class="belief-item"><span class="belief-num">07</span><span class="belief-text">The best conversations are the ones where you learn something new.</span></div>
-    <div class="belief-item"><span class="belief-num">08</span><span class="belief-text">You don't understand a system until you understand how it fails.</span></div>
-  </div>
-
-
-  <!-- FAVORITE IDEAS -->
-  <div class="section-title">Favorite Ideas in Computing</div>
-
-  <div class="ideas-grid">
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Virtual Memory</span>
-        <span class="idea-tag">systems</span>
-      </div>
-      <div class="idea-desc">The illusion that programs have infinite memory.</div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Hash Maps</span>
-        <span class="idea-tag">data structures</span>
-      </div>
-      <div class="idea-desc">The GOAT of all GOATS.</div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Cache Hierarchy</span>
-        <span class="idea-tag">systems</span>
-      </div>
-      <div class="idea-desc">This is why algorithms that touch memory sequentially can be 10–100× faster. So don’t use linked lists! </div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Gradient Descent</span>
-        <span class="idea-tag">ml</span>
-      </div>
-      <div class="idea-desc">Another GOAT of all GOATS the way it handles insane optimization landscapes. Still feels like magic how it powers modern ML. </div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Attention</span>
-        <span class="idea-tag">ml</span>
-      </div>
-      <div class="idea-desc">Everything interacts with everything else through similarity.</div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Embeddings</span>
-        <span class="idea-tag">ml</span>
-      </div>
-      <div class="idea-desc">Abstract concepts become points in space. And suddenly you can do math on meaning.</div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">Backtracking</span>
-        <span class="idea-tag">algorithms</span>
-      </div>
-      <div class="idea-desc">Recursively exploring entire decision spaces with DFS is super elegant.</div>
-    </div>
-
-    <div class="idea-card">
-      <div class="idea-top">
-        <span class="idea-name">False Sharing</span>
-        <span class="idea-tag">concurrency</span>
-      </div>
-      <div class="idea-desc">Threads interfering with each other just by touching nearby memory. Performance killer that’s invisible at the code level.</div>
-    </div>
-
-  </div>
-
-
-  <!-- THINGS ABOUT ME -->
-  <div class="section-title">Things About Me</div>
-
-  <div class="think-grid">
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">I enjoy basketball and cricket. Favorite athletes: Kyrie Irving, Westbrook, Babar Azam, Ibrahim Zadran.</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">I can solve a Rubik's cube in under 10 seconds, and was sponsored by SpeedCubeShop when I was younger.</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">I like traveling. Lake Como was one of my favorite places.</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">Favorite food: biryani.</div>
-    </div>
-
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">I lived in Colorado for 10 years.</div>
-    </div>
-    <div class="think-card">
-      <div class="think-dot" style="background: #ffffff;"></div>
-      <div class="think-text">I did computational biology research on autism in high school and even won a few awards. I thought I was destined to become a doctor.</div>
-    </div>
-
-</div>
-
+<main>
+<header>
+<h1>Mokshith Mannuru</h1>
+<nav aria-label="Personal links"><a href="https://github.com/mmannuru">GitHub</a> / <a href="mailto:mokshithm15@gmail.com">Email</a> / <a href="https://leetcode.com/mmannuru">LeetCode</a> / <a href="https://linkedin.com/in/mokshithmannuru">LinkedIn</a></nav>
+</header>
+<p>I'm currently studying computer science at Georgia Tech, where I'm finishing my master's. I also did my undergrad here.</p>
+<p>I've spent the past few years exploring different areas of computing, both through school and industry. I'll be working on high-frequency trading systems this coming summer.</p>
+<p>I gravitate towards deeply technical work. I believe technical competence affords you a tremendous amount of optionality in life, and that developing it requires patience and intellectual honesty. I also really enjoy the process of going from being completely confused about something to understanding it well.</p>
+<p>My interests in computing have changed quite a bit over time. Algorithms were among my favorite classes in college, and I still enjoy working through difficult algorithmic problems. I was initially drawn to machine learning because of its mathematical foundations, but much of applied AI today feels far removed from what made the field interesting to me in the first place. Lately, I've found myself more interested in computer systems, performance, and distributed computing.</p>
+<section>
+<h2>Some things I believe</h2>
+<ul>
+<li>There's a meaningful difference between getting something done and doing it well. I have a lot of respect for people who take pride in their work, even when nobody is watching.</li>
+<li>I think there's a lot to be gained from approaching education with a genuine desire to learn. Some of the most rewarding moments in college have been when something I've struggled to understand finally clicks. I really admire people who are driven by that feeling.</li>
+<li>Money is an incredibly powerful tool. Beyond material things, it unlocks experiences, freedom, and the ability to take risks. I think that's worth being ambitious about.</li>
+<li>Good discourse is one of the most important aspects of human life. I think we owe it to ourselves to understand what's happening in the world, engage with different perspectives, and regularly challenge our own thinking.</li>
+<li>I'm excited by technological progress, but also deeply concerned about what AI-driven job displacement could mean for society.</li>
+<li>Not everything in life needs to be optimized. Sometimes, it's okay to do nothing.</li>
+</ul>
+</section>
+<section>
+<h2>Other</h2>
+<p>I love basketball, both playing and watching it. Sports are fascinating to me, not just because of the competition, but because of their ability to bring people together.</p>
+<p>I used to be pretty into speedcubing. I can solve a Rubik's cube in under 10 seconds and was sponsored by SpeedCubeShop when I was younger.</p>
+<p>I love food, movies, and pretty much every form of entertainment, including an admittedly excessive amount of short-form content. I'd also like to see as much of the world as I can.</p>
+<p>After spending a summer at Google trying nearly every type of coffee, I realized that all I really wanted was an iced vanilla latte.</p>
+<p>I'm a big fan of Christmas. I recently bought a Christmas tree for my room because I think we could all use a little more festive spirit.</p>
+<p>Above all, I care a lot about my family and friends. As much as I enjoy thinking about the future, some of the best parts of life are probably the things I'm already experiencing.</p>
+<p>I'm always happy to meet interesting people and hear how they think about the world. Feel free to <a href="mailto:mokshithm15@gmail.com">reach out</a>!</p>
+</section>
+</main>
 </body>
 </html>
